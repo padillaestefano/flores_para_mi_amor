@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Día de las Flores Amarillas</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #fff0f5; /* Fondo rosa suave romántico */
+            color: #333;
+            text-align: center;
+        }
+
+        /* Reproductor de música */
+        audio {
+            margin: 20px 0; /* separa del contenido */
+            width: 80%;
+            max-width: 400px;
+            outline: none;
+        }
+
+        /* Sección principal */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            padding-top: 20px;
+            color: #ff0066;
+            height: auto;
+        }
+
+        .hero h1 {
+            font-size: 2.5em;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #ff3366; /* Texto romántico rosa fuerte */
+            margin: 0 0 20px 0;
+            text-shadow: 2px 2px 5px #ffccd5;
+        }
+
+        .hero-img {
+            width: 90%;
+            max-width: 700px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(255, 102, 153, 0.3);
+        }
+
+        /* Sección de tarjetas */
+        .cards {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 50px 20px;
+            gap: 30px;
+        }
+
+        .card {
+            background-color: #fff5f8;
+            border-radius: 20px;
+            box-shadow: 0 8px 15px rgba(255, 153, 180, 0.3);
+            width: 90%;
+            max-width: 400px;
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            border-bottom: 1px solid #ffccd5;
+        }
+
+        .card p {
+            margin: 15px;
+            font-size: 1em;
+            color: #ff3366;
+            font-style: italic;
+        }
+
+        /* Sección final */
+        .footer {
+            background-color: #ffe6f0;
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+
+        .footer h2 {
+            margin: 0 0 20px 0;
+            color: #ff3366;
+        }
+
+        .footer p {
+            font-size: 1.1em;
+            margin: 5px 0;
+            color: #ff6699;
+        }
+
+        /* Responsive */
+        @media (min-width: 600px) {
+            .cards {
+                flex-direction: row;
+                justify-content: center;
+            }
+            .card {
+                margin: 0 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Música con controles visibles -->
+    <audio controls autoplay loop>
+        <source src="floresamarillastuyyo.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio HTML5.
+    </audio>
+
+    <!-- Sección principal -->
+    <section class="hero">
+        <h1>FELIZ 21 DE SEPTIEMBRE, PRECIOSA</h1>
+        <img src="ramoderosasamarillasygirasol.png" alt="Ramo de flores amarillas" class="hero-img">
+    </section>
+
+    <!-- Sección de tarjetas -->
+    <section class="cards">
+        <div class="card">
+            <img src="imagen1.jpeg" alt="Foto 1">
+            <p>"Mi lugar favorito es a tu lado".</p>
+        </div>
+        <div class="card">
+            <img src="imagen2.jpeg" alt="Foto 2">
+            <p>"Contigo, todo es más bonito".</p>
+        </div>
+    </section>
+
+    <!-- Sección final -->
+    <section class="footer">
+        <h2>Con todo cariño: DE _ ESTEFANO _ PARA _ANA</h2>
+        <p>TE QUIERO MUCHISIMO ERES TODO PARA MÍ ❤️</p>
+    </section>
+
+</body>
+</html>
